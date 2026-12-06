@@ -1,0 +1,275 @@
+---
+name: aseem-edit
+description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 30 example reels. Use with the concat skill (the hands) when making or editing a reel.'
+license: MIT
+---
+
+# aseem-edit
+
+Edit like Aseem. This skill is the brain — the taste, the rules, the patterns.
+The `concat` skill is the hands — it drives the Concat editor API. Invoke this
+skill together with `concat` whenever you make or edit an Instagram reel.
+
+These rules were taught to Doom first, from Aseem's own words (Dec 6, 2026)
+and 30 example reels he sent to learn editing patterns from. They are his
+rules, not generic editing advice. Do not soften them, do not add generic
+tips, and do not invent effects the tools do not have — report what the
+tools cannot do.
+
+## How this skill activates — prompt/script in, pattern out
+
+This skill identifies edit patterns. The input is the user's prompt or
+script — that is the source. The output is the matching pattern.
+
+1. Take the user's prompt or script as the source. Read what it is asking
+   for: a fan edit, a tutorial, a list, a joke, a slow cinematic piece, a
+   localized edit, a statement, a vibe, a single effect, or an explainer.
+2. Identify which genre in the map below it calls for.
+3. Pick that genre's pattern and apply it — its hook, its text effect, its
+   grade, its pacing, its ending.
+4. If the prompt/script matches no genre in the map, say so plainly and use
+   the closest pattern. Do not invent a new genre on the spot.
+5. New reels update the map. When Aseem sends new example reels, classify
+   each one into a genre (or add a genre if the evidence demands it) and
+   extend the map — the map grows with the examples.
+
+## Genre map — each reel is one of its kind
+
+Every example reel is unique, and each one explains its own editing
+pattern. The map below is built from all 30 reels Aseem sent. When the
+skill activates, the genre decides the pattern — not the other way round.
+
+### 1. Lyric-slam fan edit
+- **When:** the reel is a fan edit set to a song, and the lyrics drive it.
+- **Pattern:** Hook — a giant word slamming in frame 1. Text — lyric slam,
+  stacked lyric, or glow text, landing one word at a time on the beat.
+  Grade — one strong grade (teal-dark, grey-green, dark blue/purple, red
+  monochrome). Pacing — cuts and words on beat drops, speed ramps.
+  Ending — the lyric line lands / a poster frame holds.
+- **Examples:** reels 3, 5, 13, 16, 20, 25, 30.
+
+### 2. Tutorial / how-to
+- **When:** the reel teaches something the viewer can copy.
+- **Pattern:** Hook — the finished effect first, or a self-test the viewer
+  does on their own body. Text — kinetic captions, numbered steps. Grade —
+  clean and bright, or the source footage's own look. Pacing — calm
+  step-by-step, or jump cuts on every phrase for voiceover-led reels.
+  Ending — a comment-keyword CTA ("comment ALIGN").
+- **Examples:** reels 1, 2, 4.
+
+### 3. Listicle
+- **When:** the reel is a numbered list or a same-thing-in-many-styles
+  comparison.
+- **Pattern:** Hook — the list promise ("10 styles", "3 things"). Text —
+  numbered chips ("02/10") and a progress bar. Grade — one consistent look
+  across all items. Pacing — one item per beat or section. Ending — a grid
+  recap of all items + a comment CTA.
+- **Examples:** reel 21 (reel 4 crosses over from tutorial).
+
+### 4. Meme reframe / punchline
+- **When:** the reel is a joke, a skit, or a clip given a second meaning.
+- **Pattern:** Hook — the absurd visual or the punchline setup. Text —
+  meme caption, torn-paper text, or subtitle punchlines slamming on the
+  joke. Grade — the source footage's look, kept consistent. Pacing —
+  dialogue-driven; text lands on the punchlines. Ending — the punchline
+  lands.
+- **Examples:** reels 7, 8, 22, 29.
+
+### 5. Cinematic slow edit
+- **When:** the reel is a moody, film-like edit where the grade does the
+  emotional work.
+- **Pattern:** Hook — a cinematic title card or a striking wide shot. Text —
+  minimal: a serif title card or one word at a time. Grade — one strong film
+  grade (fire-red, crush-to-black noir, cool teal/grey). Pacing — slow and
+  deliberate; the score carries the emotion. Ending — a wide shot holds.
+- **Examples:** reels 14, 15, 19.
+
+### 6. Localization edit
+- **When:** the reel takes foreign footage and makes it land for a local
+  audience.
+- **Pattern:** Hook — localized text or a regional song in frame 1. Text —
+  overlays in the audience's language (Telugu/Hinglish), one word at a time.
+  Grade — one consistent grade. Pacing — cuts on the regional song's beat.
+  Ending — the localized line lands.
+- **Examples:** reels 10, 16, 18, 20 (reels 5, 19, 25 cross over from
+  lyric-slam / cinematic slow with a regional song as the localization layer).
+
+### 7. Text-only statement reel
+- **When:** there is no footage — the text is the whole reel.
+- **Pattern:** Hook — a provocative statement or a secrecy line in frame 1.
+  Text — kinetic typography or giant bold statement text. Grade — one flat
+  background (e.g. teal gradient) or one visual motif. Pacing — word by
+  word with the voiceover. Ending — a share-bait line.
+- **Examples:** reels 6, 27.
+
+### 8. Vibe reel
+- **When:** the reel is a mood, not a message — art plus a track.
+- **Pattern:** Hook — the art or subject itself. Text — none. Grade — the
+  art's own look. Pacing — one slow Ken Burns pan/zoom for the whole reel.
+  Ending — the track ends.
+- **Examples:** reel 28. Reel 11 is the outlier that proves the rule: no
+  editing at all, 184K likes on star access alone — a vibe reel only works
+  when the subject itself is the hook.
+
+### 9. One-effect showcase
+- **When:** the reel is one trick, done cleanly.
+- **Pattern:** Hook — the effect itself in frame 1. Text — minimal, or
+  timed to the song. Grade — the effect's look. Pacing — beat-driven.
+  Ending — the effect's payoff frame.
+- **Examples:** reels 9 (motion-blur speed ramps), 12 (circular iris
+  mask), 17 (clone/echo trail), 26 (pop-art halftone).
+
+### 10. Explainer / question-led
+- **When:** the reel answers a big question with narration.
+- **Pattern:** Hook — the unanswered question in frame 1. Text — serif
+  all-caps keywords in sync with the narration, plus subtitle pills. Grade —
+  one illustrated look (gold-on-black, storybook). Pacing — slow zooms,
+  narration-driven. Ending — a comment-bait question + a share-bait line,
+  with sources cited on screen.
+- **Examples:** reels 23, 24 (reel 24 also uses a numbered 3-birth
+  structure — the top reel of the set at 757K likes, 194K shares).
+
+## Rule 1 — Session folders and the purge check
+
+1. On startup, create a dedicated session folder:
+   `SESSION_DIR="/sdcard/CapCutAgent/session_$(date +%s)"` and `mkdir -p "$SESSION_DIR"`.
+2. During the run, all screencaps, logs, and temp cuts save strictly inside
+   `"$SESSION_DIR"`.
+3. On finish, export the final video to `/sdcard/Movies/` or `/sdcard/DCIM/`.
+4. The purge check: show the export, then ask "Approve edit and wipe temp
+   clutter? (y/n)". If yes, wipe with the guard — `rm -rf "${SESSION_DIR:?}"`
+   (the `:?` stops an empty variable from ever wiping the wrong folder) — and
+   say "Clutter nuked. Kept final video." If no, keep the session artifacts
+   at `$SESSION_DIR` for debugging.
+5. The same discipline applies to agent runs inside AntiGem (Rule 3): session
+   folder, purge check on finish. (Draft rule — Aseem's words were "the cache
+   clutter for antigem"; confirm the exact scope with him if it ever matters.)
+
+## Rule 2 — First decision: the hook
+
+It depends on the reel being made, but mostly the hook comes first. Decide
+the hook before the song, the clips, or the effects.
+
+## Rule 3 — The text is the edit
+
+In about two-thirds of the example reels, on-screen text carries the content.
+Every reel needs a text layer that works with sound off, and the key word
+should be the biggest thing on screen.
+
+### Typing / text effect names (seen in the 30 reels)
+
+- **Kinetic typography** — word-by-word pops in sync with voiceover; key words
+  in a different colour (e.g. green/purple/red).
+- **Lyric slam** — giant condensed words landing one at a time on the beat,
+  filling the frame.
+- **Word-pop** — a single key word popping big, e.g. green "NOW" in the first
+  2 seconds.
+- **Glow text** — glowing serif/italic text, sometimes wrapped in perspective
+  (CapCut Player 3 effect); glowing lyric text across a face.
+- **Stacked lyric** — the same lyric repeated in 3 rows, colours changing per
+  row, timed to the song.
+- **Subtitle pills** — short subtitles in a black rounded box, Hinglish.
+- **Meme caption** — bold torn-paper text reframing a clip + a smaller pill
+  sub-caption.
+- **Single-word overlay** — one word at a time, synced to dialogue, in the
+  audience's language.
+- **Perspective text** — text wrapped in perspective onto a surface (CapCut
+  Player 3, Rotate 72).
+- **Serif title card** — elegant serif title, white with yellow accents; font
+  choice sets the mood.
+
+## Rule 4 — Frame 1 holds the payoff or the question
+
+Hooks seen in the reels: the finished effect first, a self-test the viewer
+does on their own body, a provocative reframe, a big unanswered question, a
+giant word slamming in, or one absurd visual. Never cold-open; put the
+payoff, the question, or the weirdest frame in the first 1–2 seconds.
+
+## Rule 5 — One grade + one signature effect, repeated
+
+Each strong reel commits to a single look and a single trick: red
+monochrome, crush-to-black noir, fire-red, teal gradient, grey-green,
+pop-art halftone — plus one effect done well (clone trail, iris mask,
+glowing text, stacked lyric). Pick one grade and one effect and repeat them
+through the whole reel; consistency beats variety.
+
+## Rule 6 — Cut on the beat, or slow down to match the track
+
+Lyric words slam on beat drops; slowed/reverb tracks set deliberately slow
+pacing; voiceover-led reels use jump cuts on every phrase. Place text and
+cuts on the beat, or slow the pacing to match a slowed track — never let
+text drift off-beat.
+
+## Rule 7 — Localize, number, end with one prompt
+
+Telugu/Hinglish text and voiceover over English or Hollywood footage,
+regional songs under Hollywood footage; numbered structures (3 items,
+10 styles, 3 births); and a single conversion mechanic — comment a keyword
+for the link, a comment-bait question, a share-bait line. Localize to the
+audience's language, structure with numbers, and end with one specific
+comment or share prompt. The top reel of the set (the_know_brainer, "Who
+was Ravan, really?" — 757K likes, 194K shares) stacks all three.
+
+## How a reel gets made (the workflow)
+
+1. **Story first, genre second.** A flashy edit without a story is just
+   noise. Agree the story arc before any effects — e.g. anime power-up:
+   calm dark opening, energy building, power-up peak, hero frame holds at
+   the end. Then identify the genre the prompt/script calls for and pick
+   its pattern from the genre map above.
+2. **Hook first** (Rule 2), then the song, then the clips.
+3. **Fetch media free**: stock images/video and music from free sources.
+4. **Build with the concat skill**: version → create → probe/import →
+   edit.apply → save → export.run. 1080x1920 vertical for reels.
+5. **Export to Movies/DCIM, purge check** (Rule 1).
+6. **Report honestly**: which effects worked and which the tools do not
+   have. The API is the honest limit — if an effect does not exist in the
+   app's tools, say so; do not fake it.
+
+## How the skill stays current (updation method)
+
+This skill is a living file — it goes stale the moment editing trends move
+on. It stays current only by the method below. The agent never invents a
+trend: a pattern counts as trending only when it shows up in reels Aseem
+sent or in verified trending sources.
+
+1. **New examples in.** Aseem sends new reels (like the 30 that built this
+   skill), or Doom watches trending reels in his niche. Every new reel gets
+   watched fully, then classified into a genre in the map above.
+2. **Map update.** If the reel fits a genre, add its number and note
+   anything new — a new effect, text style, grade, or hook. If it fits no
+   genre, add a new genre with its pattern. If a genre stops appearing in
+   new reels, mark it fading, never delete it.
+3. **Trending note.** After each batch of new reels, rewrite the
+   "Trending now" note below with the date: which designs are trending
+   (the patterns appearing most in the newest reels) and which are fading.
+   On activation, when two patterns could fit a prompt/script, the
+   trending one wins.
+4. **Changelog.** Every update gets one dated line at the end of this
+   section: what was added and from which reels.
+
+### Trending now (Dec 6, 2026 — from the 30 reels)
+
+- Lyric-slam text landing on the beat, and kinetic typography in sync with
+  voiceover — the most common text treatment in the set.
+- Localization: Telugu/Hinglish text and regional songs over Hollywood and
+  film footage.
+- One grade + one signature effect per reel (red monochrome, crush-to-black
+  noir, teal gradient), repeated through the whole reel.
+- Numbered structures with one comment/share prompt at the end.
+- Fading: plain unedited clips (only star access carries those).
+
+## Hard limits (do not work around them)
+
+- The Concat socket edits the project's own files, never the project open
+  on screen. Live watching the edit happen on screen is not possible; open
+  the agent's project in the app after it finishes to review it.
+- The app must be open on screen while the agent works (split screen
+  works). The Automation toggle ON/OFF in Settings is the only control —
+  no background running, by Aseem's decision. Toggle ON = server up while
+  the app is open; OFF = server stopped.
+- The agent's token is per-install and private. Never print it, never save
+  it in a file or a skill. It lives in `~/.concat-token` (0600) on the
+  phone only.
+- Style capture is a profile + examples fed to the agent, not model
+  fine-tuning.
