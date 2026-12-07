@@ -1,6 +1,6 @@
 ---
 name: aseem-edit
-description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 49 example reels. Use with the concat skill (the hands) when making or editing a reel.'
+description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Also picks the recreation route for a reel Aseem wants to remake in the exact style: AntiGem alone, AntiGem + CapCut, AntiGem + Alight Motion, or AI images first. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 49 example reels. Use with the concat skill (the hands) when making or editing a reel.'
 license: MIT
 ---
 
@@ -11,7 +11,7 @@ The `concat` skill is the hands — it drives the Concat editor API. Invoke this
 skill together with `concat` whenever you make or edit an Instagram reel.
 
 These rules were taught to Doom first, from Aseem's own words (Dec 6, 2026)
-and 30 example reels he sent to learn editing patterns from. They are his
+and 49 example reels he sent to learn editing patterns from. They are his
 rules, not generic editing advice. Do not soften them, do not add generic
 tips, and do not invent effects the tools do not have — report what the
 tools cannot do.
@@ -32,6 +32,10 @@ script — that is the source. The output is the matching pattern.
 5. New reels update the map. When Aseem sends new example reels, classify
    each one into a genre (or add a genre if the evidence demands it) and
    extend the map — the map grows with the examples.
+
+Second mode — recreate a reel: when Aseem sends a reel he wants to remake
+in its exact style, answer with the recreation route instead. See
+Recreation route below.
 
 ## Genre map — each reel is one of its kind
 
@@ -230,6 +234,41 @@ was Ravan, really?" — 757K likes, 194K shares) stacks all three.
    have. The API is the honest limit — if an effect does not exist in the
    app's tools, say so; do not fake it.
 
+## Recreation route — remake a reel in its exact style
+
+When Aseem sends a reel he wants to recreate, the skill answers with the
+route — which tools, in which order — and the one thing it needs. It does
+not guess: the route comes from the per-reel verdicts (49 reels, Dec 7,
+2026, in the Feasibility section of reel-lessons.md).
+
+1. Watch the reel, identify its genre and pattern from the map above.
+2. Pick the route:
+   - **AntiGem alone** — the reel is text, kinetic type, or drawn art.
+     Code draws it (HTML/SVG), Concat assembles. Needs: only the
+     script/text.
+   - **AntiGem + CapCut** — the reel needs real footage plus text, cuts,
+     or grade. Needs: the original clip, or a matching free clip.
+   - **AntiGem + Alight Motion** — the reel is motion graphics, masking,
+     or an effect Concat doesn't have. Needs: the clip, plus the effect
+     built in Alight Motion.
+   - **AI images first, then AntiGem** — the reel's visuals are generated
+     art (10 styles, storybook, PS2 3D, surreal). Needs: AI images (Nano
+     Banana / Flow), then code or Concat assembles.
+   - **CapCut alone** — the reel is a footage edit with an effect Concat
+     doesn't have (clone trail, iris mask). Needs: the clip.
+3. Name the one missing ingredient before starting. If the original clip
+   is needed and Aseem doesn't have it, say so plainly and offer the
+   closest free clip or the code-drawn version instead.
+4. Never claim a route works when the verdict is partial (◐) or no (❌).
+   Say what's partial and what the fallback is.
+5. New recreations feed back: after each remake, note which route was
+   used and whether it worked — the verdicts stay honest.
+
+Route evidence: AntiGem fully does 23 of the 49, partly does 24, cannot
+do 1 (reel 17, clone trail — CapCut or Alight Motion only). AI video
+generation only wins where the footage itself is generated (reels 21, 22,
+23, 24, 34, 35, 36, 46).
+
 ## How the skill stays current (updation method)
 
 This skill is a living file — it goes stale the moment editing trends move
@@ -268,6 +307,7 @@ sent or in verified trending sources.
 - Fading: plain unedited clips (only star access carries those).
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
+Changelog — Dec 7, 2026: added Recreation route section (Aseem's idea) — reel in, route out, from the 49-reel feasibility verdicts.
 
 ## Hard limits (do not work around them)
 
