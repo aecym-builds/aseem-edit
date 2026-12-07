@@ -1,6 +1,6 @@
 ---
 name: aseem-edit
-description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 30 example reels. Use with the concat skill (the hands) when making or editing a reel.'
+description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 49 example reels. Use with the concat skill (the hands) when making or editing a reel.'
 license: MIT
 ---
 
@@ -36,7 +36,7 @@ script — that is the source. The output is the matching pattern.
 ## Genre map — each reel is one of its kind
 
 Every example reel is unique, and each one explains its own editing
-pattern. The map below is built from all 30 reels Aseem sent. When the
+pattern. The map below is built from all 49 reels Aseem sent (30 + 18 on the evening of Dec 6, 2026). When the
 skill activates, the genre decides the pattern — not the other way round.
 
 ### 1. Lyric-slam fan edit
@@ -46,7 +46,7 @@ skill activates, the genre decides the pattern — not the other way round.
   Grade — one strong grade (teal-dark, grey-green, dark blue/purple, red
   monochrome). Pacing — cuts and words on beat drops, speed ramps.
   Ending — the lyric line lands / a poster frame holds.
-- **Examples:** reels 3, 5, 13, 16, 20, 25, 30.
+- **Examples:** reels 3, 5, 13, 16, 20, 25, 30, 37, 38, 47, 48, 49 (37, 38, 47, 48, 49 are kinetic-typography lyric edits from the Dec 6 evening batch).
 
 ### 2. Tutorial / how-to
 - **When:** the reel teaches something the viewer can copy.
@@ -55,7 +55,11 @@ skill activates, the genre decides the pattern — not the other way round.
   clean and bright, or the source footage's own look. Pacing — calm
   step-by-step, or jump cuts on every phrase for voiceover-led reels.
   Ending — a comment-keyword CTA ("comment ALIGN").
-- **Examples:** reels 1, 2, 4.
+  New sub-pattern (Dec 6 evening): the AI-tool pitch — a proof-before-pitch
+  demo of a skill or prompt set, gated behind a comment keyword ("comment
+  CODE / STYLE / EFFECTS for the link"). Verify delivery before trusting
+  the pitch: one creator in this batch never sent the skill after commenting.
+- **Examples:** reels 1, 2, 4, 31, 32, 33, 34, 35, 36, 39, 44 (31–36, 39 are AI-tool pitches; 44 lists 6 open-source repos for automating video production in code).
 
 ### 3. Listicle
 - **When:** the reel is a numbered list or a same-thing-in-many-styles
@@ -64,7 +68,7 @@ skill activates, the genre decides the pattern — not the other way round.
   numbered chips ("02/10") and a progress bar. Grade — one consistent look
   across all items. Pacing — one item per beat or section. Ending — a grid
   recap of all items + a comment CTA.
-- **Examples:** reel 21 (reel 4 crosses over from tutorial).
+- **Examples:** reel 21 (reel 4 crosses over from tutorial; reel 39 crosses over from tutorial — 7 VFX presets).
 
 ### 4. Meme reframe / punchline
 - **When:** the reel is a joke, a skit, or a clip given a second meaning.
@@ -82,7 +86,7 @@ skill activates, the genre decides the pattern — not the other way round.
   minimal: a serif title card or one word at a time. Grade — one strong film
   grade (fire-red, crush-to-black noir, cool teal/grey). Pacing — slow and
   deliberate; the score carries the emotion. Ending — a wide shot holds.
-- **Examples:** reels 14, 15, 19.
+- **Examples:** reels 14, 15, 19, 40, 42, 45 (40, 42 are fan-edit cinematic montages; 45 is a day→night masking transition).
 
 ### 6. Localization edit
 - **When:** the reel takes foreign footage and makes it land for a local
@@ -100,15 +104,15 @@ skill activates, the genre decides the pattern — not the other way round.
   Text — kinetic typography or giant bold statement text. Grade — one flat
   background (e.g. teal gradient) or one visual motif. Pacing — word by
   word with the voiceover. Ending — a share-bait line.
-- **Examples:** reels 6, 27.
+- **Examples:** reels 6, 27 (reel 47 crosses over from lyric-slam — minimalist black-and-white kinetic typography).
 
 ### 8. Vibe reel
 - **When:** the reel is a mood, not a message — art plus a track.
 - **Pattern:** Hook — the art or subject itself. Text — none. Grade — the
   art's own look. Pacing — one slow Ken Burns pan/zoom for the whole reel.
   Ending — the track ends.
-- **Examples:** reel 28. Reel 11 is the outlier that proves the rule: no
-  editing at all, 184K likes on star access alone — a vibe reel only works
+- **Examples:** reels 28, 46 (46 is abstract surreal motion design).
+  Reel 11 is the outlier that proves the rule: no editing at all, 184K likes on star access alone — a vibe reel only works
   when the subject itself is the hook.
 
 ### 9. One-effect showcase
@@ -233,7 +237,7 @@ on. It stays current only by the method below. The agent never invents a
 trend: a pattern counts as trending only when it shows up in reels Aseem
 sent or in verified trending sources.
 
-1. **New examples in.** Aseem sends new reels (like the 30 that built this
+1. **New examples in.** Aseem sends new reels (like the 49 that built this
    skill), or Doom watches trending reels in his niche. Every new reel gets
    watched fully, then classified into a genre in the map above.
 2. **Map update.** If the reel fits a genre, add its number and note
@@ -248,16 +252,22 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 6, 2026 — from the 30 reels)
+### Trending now (Dec 6, 2026 — evening batch, reels 32–49)
 
-- Lyric-slam text landing on the beat, and kinetic typography in sync with
-  voiceover — the most common text treatment in the set.
-- Localization: Telugu/Hinglish text and regional songs over Hollywood and
-  film footage.
-- One grade + one signature effect per reel (red monochrome, crush-to-black
-  noir, teal gradient), repeated through the whole reel.
-- Numbered structures with one comment/share prompt at the end.
+- Kinetic typography dominates the new "learn" reels — 5 of the 12 learn
+  reels (37, 38, 47, 48, 49) are kinetic-typography / lyric-slam edits.
+  When two patterns could fit, the kinetic-typography one wins.
+- AI-tool pitch reels are now a recurring category: 6 of the 18 new reels
+  (32–36, 39) gate a skill or prompt set behind a comment keyword. The
+  conversion mechanic is comment-to-DM — verify the creator actually
+  delivers before trusting the pitch.
+- Localization holds: Telugu/Hinglish text and regional songs over
+  Hollywood and film footage, still in the new batch.
+- One grade + one signature effect per reel, repeated through the whole
+  reel — unchanged from the first 30.
 - Fading: plain unedited clips (only star access carries those).
+
+Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
 
 ## Hard limits (do not work around them)
 
