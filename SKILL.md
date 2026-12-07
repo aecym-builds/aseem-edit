@@ -1,6 +1,6 @@
 ---
 name: aseem-edit
-description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Also picks the recreation route for a reel Aseem wants to remake in the exact style: AntiGem alone, AntiGem + CapCut, AntiGem + Alight Motion, or AI images first. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 49 example reels. Use with the concat skill (the hands) when making or editing a reel.'
+description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Also picks the recreation route for a reel Aseem wants to remake in the exact style: AntiGem alone, AntiGem + CapCut, AntiGem + Alight Motion, or AI images first. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 64 example reels. Use with the concat skill (the hands) when making or editing a reel.'
 license: MIT
 ---
 
@@ -11,7 +11,7 @@ The `concat` skill is the hands — it drives the Concat editor API. Invoke this
 skill together with `concat` whenever you make or edit an Instagram reel.
 
 These rules were taught to Doom first, from Aseem's own words (Dec 6, 2026)
-and 49 example reels he sent to learn editing patterns from. They are his
+and 64 example reels he sent to learn editing patterns from. They are his
 rules, not generic editing advice. Do not soften them, do not add generic
 tips, and do not invent effects the tools do not have — report what the
 tools cannot do.
@@ -40,7 +40,7 @@ Recreation route below.
 ## Genre map — each reel is one of its kind
 
 Every example reel is unique, and each one explains its own editing
-pattern. The map below is built from all 49 reels Aseem sent (30 + 18 on the evening of Dec 6, 2026). When the
+pattern. The map below is built from all 64 reels Aseem sent (30 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026). When the
 skill activates, the genre decides the pattern — not the other way round.
 
 ### 1. Lyric-slam fan edit
@@ -50,7 +50,7 @@ skill activates, the genre decides the pattern — not the other way round.
   Grade — one strong grade (teal-dark, grey-green, dark blue/purple, red
   monochrome). Pacing — cuts and words on beat drops, speed ramps.
   Ending — the lyric line lands / a poster frame holds.
-- **Examples:** reels 3, 5, 13, 16, 20, 25, 30, 37, 38, 47, 48, 49 (37, 38, 47, 48, 49 are kinetic-typography lyric edits from the Dec 6 evening batch).
+- **Examples:** reels 3, 5, 13, 16, 20, 25, 30, 37, 38, 47, 48, 49, 51, 52, 55 (37, 38, 47, 48, 49 are kinetic-typography lyric edits from the Dec 6 evening batch; 51 is art + lyrics, 52 animated lyric video, 55 gameplay + lyrics).
 
 ### 2. Tutorial / how-to
 - **When:** the reel teaches something the viewer can copy.
@@ -63,7 +63,7 @@ skill activates, the genre decides the pattern — not the other way round.
   demo of a skill or prompt set, gated behind a comment keyword ("comment
   CODE / STYLE / EFFECTS for the link"). Verify delivery before trusting
   the pitch: one creator in this batch never sent the skill after commenting.
-- **Examples:** reels 1, 2, 4, 31, 32, 33, 34, 35, 36, 39, 44 (31–36, 39 are AI-tool pitches; 44 lists 6 open-source repos for automating video production in code).
+- **Examples:** reels 1, 2, 4, 31, 32, 33, 34, 35, 36, 39, 44, 50, 56, 62, 63, 64 (31–36, 39 are AI-tool pitches; 44 lists 6 open-source repos for automating video production in code; 50 is an InVideo fisheye pitch, 56 a "taste and style" commentary, 62 a phone-editing series, 63 the Lemo masterclass pitch, 64 a design-archives resource list).
 
 ### 3. Listicle
 - **When:** the reel is a numbered list or a same-thing-in-many-styles
@@ -81,7 +81,7 @@ skill activates, the genre decides the pattern — not the other way round.
   joke. Grade — the source footage's look, kept consistent. Pacing —
   dialogue-driven; text lands on the punchlines. Ending — the punchline
   lands.
-- **Examples:** reels 7, 8, 22, 29.
+- **Examples:** reels 7, 8, 22, 29, 57 (57 reframes Batman footage with a Hindi voiceover meme).
 
 ### 5. Cinematic slow edit
 - **When:** the reel is a moody, film-like edit where the grade does the
@@ -90,7 +90,7 @@ skill activates, the genre decides the pattern — not the other way round.
   minimal: a serif title card or one word at a time. Grade — one strong film
   grade (fire-red, crush-to-black noir, cool teal/grey). Pacing — slow and
   deliberate; the score carries the emotion. Ending — a wide shot holds.
-- **Examples:** reels 14, 15, 19, 40, 42, 45 (40, 42 are fan-edit cinematic montages; 45 is a day→night masking transition).
+- **Examples:** reels 14, 15, 19, 40, 42, 45, 59, 60, 61 (40, 42 are fan-edit cinematic montages; 45 is a day→night masking transition; 59, 60, 61 are Green Lantern / JoJo / Superman fan-edit montages).
 
 ### 6. Localization edit
 - **When:** the reel takes foreign footage and makes it land for a local
@@ -115,7 +115,7 @@ skill activates, the genre decides the pattern — not the other way round.
 - **Pattern:** Hook — the art or subject itself. Text — none. Grade — the
   art's own look. Pacing — one slow Ken Burns pan/zoom for the whole reel.
   Ending — the track ends.
-- **Examples:** reels 28, 46 (46 is abstract surreal motion design).
+- **Examples:** reels 28, 46, 53, 58 (46 is abstract surreal motion design; 53 is a 2D animated short to a song; 58 is a 3D animated short).
   Reel 11 is the outlier that proves the rule: no editing at all, 184K likes on star access alone — a vibe reel only works
   when the subject itself is the hook.
 
@@ -125,7 +125,8 @@ skill activates, the genre decides the pattern — not the other way round.
   timed to the song. Grade — the effect's look. Pacing — beat-driven.
   Ending — the effect's payoff frame.
 - **Examples:** reels 9 (motion-blur speed ramps), 12 (circular iris
-  mask), 17 (clone/echo trail), 26 (pop-art halftone).
+  mask), 17 (clone/echo trail), 26 (pop-art halftone), 50 (fisheye, 3 uses;
+  crosses over from tutorial).
 
 ### 10. Explainer / question-led
 - **When:** the reel answers a big question with narration.
@@ -238,7 +239,7 @@ was Ravan, really?" — 757K likes, 194K shares) stacks all three.
 
 When Aseem sends a reel he wants to recreate, the skill answers with the
 route — which tools, in which order — and the one thing it needs. It does
-not guess: the route comes from the per-reel verdicts (49 reels, Dec 7,
+not guess: the route comes from the per-reel verdicts (64 reels, Dec 7,
 2026, in the Feasibility section of reel-lessons.md).
 
 1. Watch the reel, identify its genre and pattern from the map above.
@@ -264,10 +265,11 @@ not guess: the route comes from the per-reel verdicts (49 reels, Dec 7,
 5. New recreations feed back: after each remake, note which route was
    used and whether it worked — the verdicts stay honest.
 
-Route evidence: AntiGem fully does 23 of the 49, partly does 24, cannot
-do 1 (reel 17, clone trail — CapCut or Alight Motion only). AI video
-generation only wins where the footage itself is generated (reels 21, 22,
-23, 24, 34, 35, 36, 46).
+Route evidence: AntiGem fully does 25 of the 64, partly does 36, cannot
+do 1 (reel 17, clone trail — CapCut or Alight Motion only); 2 have no
+verdict (reels 11, 64 — no editing at all / a resource list, not an edit).
+AI video generation only wins where the footage itself is generated
+(reels 21, 22, 23, 24, 34, 35, 36, 46, 58).
 
 ## How the skill stays current (updation method)
 
@@ -276,7 +278,7 @@ on. It stays current only by the method below. The agent never invents a
 trend: a pattern counts as trending only when it shows up in reels Aseem
 sent or in verified trending sources.
 
-1. **New examples in.** Aseem sends new reels (like the 49 that built this
+1. **New examples in.** Aseem sends new reels (like the 64 that built this
    skill), or Doom watches trending reels in his niche. Every new reel gets
    watched fully, then classified into a genre in the map above.
 2. **Map update.** If the reel fits a genre, add its number and note
@@ -291,23 +293,26 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 6, 2026 — evening batch, reels 32–49)
+### Trending now (Dec 7, 2026 — night/morning batch, reels 50–64)
 
-- Kinetic typography dominates the new "learn" reels — 5 of the 12 learn
-  reels (37, 38, 47, 48, 49) are kinetic-typography / lyric-slam edits.
-  When two patterns could fit, the kinetic-typography one wins.
-- AI-tool pitch reels are now a recurring category: 6 of the 18 new reels
-  (32–36, 39) gate a skill or prompt set behind a comment keyword. The
-  conversion mechanic is comment-to-DM — verify the creator actually
-  delivers before trusting the pitch.
-- Localization holds: Telugu/Hinglish text and regional songs over
-  Hollywood and film footage, still in the new batch.
-- One grade + one signature effect per reel, repeated through the whole
-  reel — unchanged from the first 30.
+- Aseem is now asking feasibility outright — 6 of the 15 new reels ask
+  "Possible??" / "is this possible with antigem" (53, 54, 55, 56, 59, 61).
+  The deciding rule holds: real footage → CapCut, drawn/text → AntiGem,
+  generated footage → AI video.
+- AI-tool pitches continue (50 InVideo fisheye, 63 Lemo masterclass) —
+  comment-to-DM is still the conversion mechanic. Verify delivery before
+  trusting the pitch; the Lemo tool itself is already in hand.
+- Kinetic typography still leads the "learn" reels (51, 52, 55) — when two
+  patterns could fit, the kinetic-typography one wins.
+- Counterweight to the AI pitches: reel 56's point — AI can generate
+  videos but cannot generate taste and style. Human taste is the moat.
+- Design study enters the feed: reel 64's archives (Fonts In Use, Glaser,
+  Cooper Hewitt, Design Reviewed) feed the pixxer training directly.
 - Fading: plain unedited clips (only star access carries those).
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
 Changelog — Dec 7, 2026: added Recreation route section (Aseem's idea) — reel in, route out, from the 49-reel feasibility verdicts.
+Changelog — Dec 7, 2026 (midday): added reels 50–64 — feasibility questions answered per reel, 50/63 gated links noted, 53 AntiGem-yes, 54 partly (AI-generated 3D), 55 CapCut-only; genre map now covers 64 reels, Trending now rewritten. Reels 41 (template), 43 + 54 (promo teasers) still fit no genre yet — watching for more before adding one.
 
 ## Hard limits (do not work around them)
 
