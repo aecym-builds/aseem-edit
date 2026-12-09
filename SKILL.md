@@ -40,7 +40,7 @@ Recreation route below.
 ## Genre map — each reel is one of its kind
 
 Every example reel is unique, and each one explains its own editing
-pattern. The map below is built from all 68 reels Aseem sent (30 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026). When the
+pattern. The map below is built from all 77 reels Aseem sent (30 on Dec 6 + reel 31 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026 + 2 on Dec 9, 2026 + 7 on the evening of Dec 9, 2026). When the
 skill activates, the genre decides the pattern — not the other way round.
 
 ### 1. Lyric-slam fan edit
@@ -50,7 +50,7 @@ skill activates, the genre decides the pattern — not the other way round.
   Grade — one strong grade (teal-dark, grey-green, dark blue/purple, red
   monochrome). Pacing — cuts and words on beat drops, speed ramps.
   Ending — the lyric line lands / a poster frame holds.
-- **Examples:** reels 3, 5, 13, 16, 20, 25, 30, 37, 38, 47, 48, 49, 51, 52, 55 (37, 38, 47, 48, 49 are kinetic-typography lyric edits from the Dec 6 evening batch; 51 is art + lyrics, 52 animated lyric video, 55 gameplay + lyrics).
+- **Examples:** reels 3, 5, 13, 16, 20, 25, 30, 37, 38, 47, 48, 49, 51, 52, 55, 74 (37, 38, 47, 48, 49 are kinetic-typography lyric edits from the Dec 6 evening batch; 51 is art + lyrics, 52 animated lyric video, 55 gameplay + lyrics; 74 is a Clayface fan edit — Hindi song + text overlays re-framing a romance lyric as a villain threat).
 
 ### 2. Tutorial / how-to
 - **When:** the reel teaches something the viewer can copy.
@@ -81,7 +81,7 @@ skill activates, the genre decides the pattern — not the other way round.
   joke. Grade — the source footage's look, kept consistent. Pacing —
   dialogue-driven; text lands on the punchlines. Ending — the punchline
   lands.
-- **Examples:** reels 7, 8, 22, 29, 57 (57 reframes Batman footage with a Hindi voiceover meme).
+- **Examples:** reels 7, 8, 22, 29, 57, 71 (57 reframes Batman footage with a Hindi voiceover meme; 71 is a 3D animated Halloween skit — one costume = one punchline, 'Be the mogger' reveal).
 
 ### 5. Cinematic slow edit
 - **When:** the reel is a moody, film-like edit where the grade does the
@@ -99,8 +99,8 @@ skill activates, the genre decides the pattern — not the other way round.
   overlays in the audience's language (Telugu/Hinglish), one word at a time.
   Grade — one consistent grade. Pacing — cuts on the regional song's beat.
   Ending — the localized line lands.
-- **Examples:** reels 10, 16, 18, 20 (reels 5, 19, 25 cross over from
-  lyric-slam / cinematic slow with a regional song as the localization layer).
+- **Examples:** reels 10, 16, 18, 20, 76 (reels 5, 19, 25 cross over from
+  lyric-slam / cinematic slow with a regional song as the localization layer; 76 is a Telugu dub + glowing Telugu subtitles on a The Boys scene).
 
 ### 7. Text-only statement reel
 - **When:** there is no footage — the text is the whole reel.
@@ -115,7 +115,7 @@ skill activates, the genre decides the pattern — not the other way round.
 - **Pattern:** Hook — the art or subject itself. Text — none. Grade — the
   art's own look. Pacing — one slow Ken Burns pan/zoom for the whole reel.
   Ending — the track ends.
-- **Examples:** reels 28, 46, 53, 58 (46 is abstract surreal motion design; 53 is a 2D animated short to a song; 58 is a 3D animated short).
+- **Examples:** reels 28, 46, 53, 58, 77 (46 is abstract surreal motion design; 53 is a 2D animated short to a song; 58 is a 3D animated short; 77 is a pixel-art animated Islamic reminder story).
   Reel 11 is the outlier that proves the rule: no editing at all, 184K likes on star access alone — a vibe reel only works
   when the subject itself is the hook.
 
@@ -135,8 +135,8 @@ skill activates, the genre decides the pattern — not the other way round.
   one illustrated look (gold-on-black, storybook). Pacing — slow zooms,
   narration-driven. Ending — a comment-bait question + a share-bait line,
   with sources cited on screen.
-- **Examples:** reels 23, 24 (reel 24 also uses a numbered 3-birth
-  structure — the top reel of the set at 757K likes, 194K shares).
+- **Examples:** reels 23, 24, 72, 73, 75 (reel 24 also uses a numbered 3-birth
+  structure — the top reel of the set at 757K likes, 194K shares; 72 is a Telugu 3D metro-construction explainer, 73 a Parshuram/Ravana scripture question, 75 a Telugu 3D sewage-cycle explainer with numbered step labels).
 
 ## Rule 1 — Session folders and the purge check
 
@@ -293,24 +293,27 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 8, 2026 — evening batch, reels 65–68)
+### Trending now (Dec 9, 2026 — evening batch, reels 71–77)
 
-- AI generation is now the subject, not just the tool — 66 and 67 are
-  recipes for making films/animations with AI (Claude Code skill, Nano
-  Banana + Seedance), and 68 is a test of how close AI gets to a real
-  film (Higgsfield Isekai vs Baahubali, cut-for-cut).
-- The ASCII eye (65) is the one reel that is pure code — live, animated,
-  and the code is the proof. It feeds the pixxer ASCII work directly:
-  ASCII as a living effect, not a static render.
-- Comment-to-DM is still the conversion mechanic (67 gated behind
-  "animation") — but delivery is not guaranteed: the auto-DM never
-  arrived after following + commenting. Verify delivery before trusting
-  the pitch.
+- Telugu explainers dominate the new batch — 72 (metro), 73
+  (Parshuram/Ravana) and 75 (sewage cycle) are all question-led
+  explainers, two of them 3D animated. The explainer/question-led genre
+  is now the biggest cluster of the newest reels.
+- Typography is the explicit ask twice (75 step labels, 76 glowing
+  Telugu subtitles) — text as the teaching layer, not decoration.
+  Rule 1 (the text is the edit) holds again.
+- 3D animation keeps arriving (71, 72, 75) and the route stays the
+  same: real 3D → AI video generation; code draws the flat version
+  only.
+- Pixel art joins the code-native set: 77's pixel-art frames are
+  drawable in code, like the ASCII eye (65). Drawn frames → AntiGem;
+  generated frames → AI.
 - The deciding rule still holds: real footage → CapCut, drawn/text →
-  AntiGem, generated footage → AI video. AntiGem fully does 27 of 68,
-  partly 38.
+  AntiGem, generated footage → AI video. AntiGem fully does 29 of 77,
+  partly 44.
 
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
+Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
 Changelog — Dec 8, 2026: added reels 65–68 — 65 ASCII eye (AntiGem-yes, feeds pixxer), 66 make-the-film skill (link already collected Dec 7), 67 paper-collage recipe (gated, followed + commented, auto-DM pending), 68 Baahubali/Higgsfield A/B test; genre map now covers 68 reels, Trending now rewritten.
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
