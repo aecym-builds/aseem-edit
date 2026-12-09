@@ -1,6 +1,6 @@
 ---
 name: aseem-edit
-description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Also picks the recreation route for a reel Aseem wants to remake in the exact style: AntiGem alone, AntiGem + CapCut, AntiGem + Alight Motion, or AI images first. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 68 example reels. Use with the concat skill (the hands) when making or editing a reel.'
+description: 'Identify the editing pattern a reel needs from the user''s prompt or script, then apply it. Input = the user''s prompt/script; output = the matching genre pattern from the skill''s genre map. Also picks the recreation route for a reel Aseem wants to remake in the exact style: AntiGem alone, AntiGem + CapCut, AntiGem + Alight Motion, or AI images first. Hook first, text is the edit, one grade plus one effect, cut on the beat, localize and end with one prompt. Taught to Doom first from Aseem''s own rules and 70 example reels. Use with the concat skill (the hands) when making or editing a reel.'
 license: MIT
 ---
 
@@ -11,7 +11,7 @@ The `concat` skill is the hands — it drives the Concat editor API. Invoke this
 skill together with `concat` whenever you make or edit an Instagram reel.
 
 These rules were taught to Doom first, from Aseem's own words (Dec 6, 2026)
-and 68 example reels he sent to learn editing patterns from. They are his
+and 70 example reels he sent to learn editing patterns from. They are his
 rules, not generic editing advice. Do not soften them, do not add generic
 tips, and do not invent effects the tools do not have — report what the
 tools cannot do.
@@ -72,7 +72,7 @@ skill activates, the genre decides the pattern — not the other way round.
   numbered chips ("02/10") and a progress bar. Grade — one consistent look
   across all items. Pacing — one item per beat or section. Ending — a grid
   recap of all items + a comment CTA.
-- **Examples:** reel 21 (reel 4 crosses over from tutorial; reel 39 crosses over from tutorial — 7 VFX presets).
+- **Examples:** reel 21 (reel 4 crosses over from tutorial; reel 39 crosses over from tutorial — 7 VFX presets; reel 70 — 12 AI looks on a Windows XP wallpaper, prompts gated behind "comment EFFECTS").
 
 ### 4. Meme reframe / punchline
 - **When:** the reel is a joke, a skit, or a clip given a second meaning.
@@ -310,6 +310,7 @@ sent or in verified trending sources.
   AntiGem, generated footage → AI video. AntiGem fully does 27 of 68,
   partly 38.
 
+Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
 Changelog — Dec 8, 2026: added reels 65–68 — 65 ASCII eye (AntiGem-yes, feeds pixxer), 66 make-the-film skill (link already collected Dec 7), 67 paper-collage recipe (gated, followed + commented, auto-DM pending), 68 Baahubali/Higgsfield A/B test; genre map now covers 68 reels, Trending now rewritten.
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
