@@ -40,7 +40,7 @@ Recreation route below.
 ## Genre map — each reel is one of its kind
 
 Every example reel is unique, and each one explains its own editing
-pattern. The map below is built from all 77 reels Aseem sent (30 on Dec 6 + reel 31 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026 + 2 on Dec 9, 2026 + 7 on the evening of Dec 9, 2026). When the
+pattern. The map below is built from all 78 reels Aseem sent (30 on Dec 6 + reel 31 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026 + 2 on Dec 9, 2026 + 7 on the evening of Dec 9, 2026 + 1 on the evening of Dec 9, 2026). When the
 skill activates, the genre decides the pattern — not the other way round.
 
 ### 1. Lyric-slam fan edit
@@ -115,7 +115,7 @@ skill activates, the genre decides the pattern — not the other way round.
 - **Pattern:** Hook — the art or subject itself. Text — none. Grade — the
   art's own look. Pacing — one slow Ken Burns pan/zoom for the whole reel.
   Ending — the track ends.
-- **Examples:** reels 28, 46, 53, 58, 77 (46 is abstract surreal motion design; 53 is a 2D animated short to a song; 58 is a 3D animated short; 77 is a pixel-art animated Islamic reminder story).
+- **Examples:** reels 28, 46, 53, 58, 77, 78 (46 is abstract surreal motion design; 53 is a 2D animated short to a song; 58 is a 3D animated short; 77 is a pixel-art animated Islamic reminder story; 78 is a dancing-at-home vibe reel whose caption highlights key words in yellow).
   Reel 11 is the outlier that proves the rule: no editing at all, 184K likes on star access alone — a vibe reel only works
   when the subject itself is the hook.
 
@@ -293,27 +293,20 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 9, 2026 — evening batch, reels 71–77)
+### Trending now (Dec 9, 2026 — evening, reel 78)
 
-- Telugu explainers dominate the new batch — 72 (metro), 73
-  (Parshuram/Ravana) and 75 (sewage cycle) are all question-led
-  explainers, two of them 3D animated. The explainer/question-led genre
-  is now the biggest cluster of the newest reels.
-- Typography is the explicit ask twice (75 step labels, 76 glowing
-  Telugu subtitles) — text as the teaching layer, not decoration.
-  Rule 1 (the text is the edit) holds again.
-- 3D animation keeps arriving (71, 72, 75) and the route stays the
-  same: real 3D → AI video generation; code draws the flat version
-  only.
-- Pixel art joins the code-native set: 77's pixel-art frames are
-  drawable in code, like the ASCII eye (65). Drawn frames → AntiGem;
-  generated frames → AI.
+- New pattern: selective color highlight in captions — white body
+  text, yellow on the punchline words ("single era"), over a
+  dancing-at-home vibe clip. The highlight IS the edit; the footage
+  is only mood. Rule 1 (the text is the edit) holds again — here the
+  color, not the size, picks the key words.
 - The deciding rule still holds: real footage → CapCut, drawn/text →
-  AntiGem, generated footage → AI video. AntiGem fully does 29 of 77,
-  partly 44.
+  AntiGem, generated footage → AI video. AntiGem fully does 29 of 78,
+  partly 45.
 
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
 Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
+Changelog — Dec 9, 2026 (evening): added reel 78 — deepuuverse dancing-at-home vibe reel, caption keyword highlight (white + yellow); genre map now covers 78 reels.
 Changelog — Dec 8, 2026: added reels 65–68 — 65 ASCII eye (AntiGem-yes, feeds pixxer), 66 make-the-film skill (link already collected Dec 7), 67 paper-collage recipe (gated, followed + commented, auto-DM pending), 68 Baahubali/Higgsfield A/B test; genre map now covers 68 reels, Trending now rewritten.
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
