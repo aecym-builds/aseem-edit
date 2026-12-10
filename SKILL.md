@@ -40,7 +40,7 @@ Recreation route below.
 ## Genre map — each reel is one of its kind
 
 Every example reel is unique, and each one explains its own editing
-pattern. The map below is built from all 78 reels Aseem sent (30 on Dec 6 + reel 31 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026 + 2 on Dec 9, 2026 + 7 on the evening of Dec 9, 2026 + 1 on the evening of Dec 9, 2026). When the
+pattern. The map below is built from all 80 reels Aseem sent (30 on Dec 6 + reel 31 + 18 on the evening of Dec 6, 2026 + 15 on the night of Dec 6 / morning of Dec 7, 2026 + 4 on the evening of Dec 7, 2026 + 2 on Dec 9, 2026 + 7 on the evening of Dec 9, 2026 + 1 on the evening of Dec 9, 2026 + 2 on Dec 10, 2026). When the
 skill activates, the genre decides the pattern — not the other way round.
 
 ### 1. Lyric-slam fan edit
@@ -293,20 +293,31 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 9, 2026 — evening, reel 78)
+### Trending now (Dec 9, 2026 — evening, reel 78 + daily discovery)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
   dancing-at-home vibe clip. The highlight IS the edit; the footage
   is only mood. Rule 1 (the text is the edit) holds again — here the
   color, not the size, picks the key words.
+- Remembered Dec 9 (daily discovery, Aseem's yes): cinematic
+  earphones-and-smile Google Flow trend — reference-video face-swap,
+  10 s, 20 Flow credits, character-sheet method; fits genre 5
+  (cinematic slow edit), AI video is the route.
+  Source: https://www.visulora.in/blog/cinematic-trending-video-instagram-video-prompt
+- Remembered Dec 9 (daily discovery, Aseem's yes): AI sweater trend
+  — B&W photo, one bright coloured sweater, copy-paste ChatGPT
+  prompt; new AI-photo niche, one-colour pop is the whole edit.
+  Source: https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on
 - The deciding rule still holds: real footage → CapCut, drawn/text →
-  AntiGem, generated footage → AI video. AntiGem fully does 29 of 78,
-  partly 45.
+  AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
+  partly 47.
 
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
 Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
 Changelog — Dec 9, 2026 (evening): added reel 78 — deepuuverse dancing-at-home vibe reel, caption keyword highlight (white + yellow); genre map now covers 78 reels.
+Changelog — Dec 10, 2026: added reels 79–80 — 79 vivre.hinducollege Potter's Colony filmy edit (selective-colour red, comic-book treatment, partly), 80 sahilverma.ai box animations via Claude code prompts (partly; BOX prompt NOT obtained, no auto-DM after ~6 min); genre map now covers 80 reels.
+Changelog — Dec 9, 2026 (daily discovery): remembered, on Aseem's yes — earphones-and-smile Flow trend (genre 5) and AI sweater trend (new AI-photo niche); added to Trending now, local only, not pushed.
 Changelog — Dec 8, 2026: added reels 65–68 — 65 ASCII eye (AntiGem-yes, feeds pixxer), 66 make-the-film skill (link already collected Dec 7), 67 paper-collage recipe (gated, followed + commented, auto-DM pending), 68 Baahubali/Higgsfield A/B test; genre map now covers 68 reels, Trending now rewritten.
 
 Changelog — Dec 6, 2026 (evening): added reels 32–49 — AI-tool pitches folded into tutorial/how-to, kinetic-typography learn reels added to lyric-slam, 40/42/45 to cinematic slow, 46 to vibe, 47 as a text-only crossover; Trending now rewritten. Reels 41 (template) and 43 (promo teaser) fit no genre yet — watching for more before adding one.
