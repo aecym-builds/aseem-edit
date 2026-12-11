@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 9, 2026 — evening, reel 78 + daily discovery)
+### Trending now (Dec 11, 2026 — daily discovery, learned Dec 12)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -309,6 +309,31 @@ sent or in verified trending sources.
   — B&W photo, one bright coloured sweater, copy-paste ChatGPT
   prompt; new AI-photo niche, one-colour pop is the whole edit.
   Source: https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on
+- Learned Dec 11 (daily discovery, Aseem's yes): Sheet Lehar /
+  Seet Lehar trend — winter 4-beat format set to the Haryanvi song
+  "Seet Lehar" (cold wave): asleep under a razai/quilt, quilt flung
+  off (the flip IS the transition), shawl/saree pulled on, slow pose
+  on a foggy balcony with hot chai. Small "शीत लहर" text top, big
+  lyric words popping. Live-action first (@bhavana_.creates, Dec 5);
+  AI version is a Google Flow reference-video face-swap (Omni Flash,
+  one selfie, face-lock prompt) or two keyframes animated. No CapCut
+  template. Fits genre 5 (cinematic slow edit), AI video is the
+  route; seasonal winter niche, so Trending now, not a new genre.
+  Source: https://www.atlascloud.ai/blog/tips/sheet-lehar-ai-video
+- Learned Dec 11 (daily discovery, Aseem's yes): Tujhe Main Pyar
+  Karu horror→pink flip — 10 s, exactly 3 shots, hard cuts at 4.13 s
+  and 7.43 s. Shot 1 (0–4.13 s): B&W horror — pale grey skin,
+  glowing white eyes, messy hair, silent scream. Hard cut. Shot 2
+  (4.13–7.43 s): full colour, sunny, soft pink kurta, gentle smile,
+  white lens flash at the end. Shot 3 (7.43–10 s): lakeside, turn
+  to camera, calm smile, hold still to the end. The contrast is the
+  whole edit: scary hook holds the scroll, sweet payoff + song drop
+  lands on the first cut. Made in Google Flow: reference video +
+  one clear front photo, face/hair lock, 9:16, 1 output, silent
+  video, song added after in CapCut/Instagram. Fits genre 4 (meme
+  reframe / punchline) with genre 5 grade flip; AI video is the
+  route.
+  Source: https://promptseen.com/tujhe-main-pyar-karu-viral-editing-prompt/
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
@@ -317,6 +342,7 @@ Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announ
 Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
 Changelog — Dec 9, 2026 (evening): added reel 78 — deepuuverse dancing-at-home vibe reel, caption keyword highlight (white + yellow); genre map now covers 78 reels.
 Changelog — Dec 10, 2026: added reels 79–80 — 79 vivre.hinducollege Potter's Colony filmy edit (selective-colour red, comic-book treatment, partly), 80 sahilverma.ai box animations via Claude code prompts (partly; BOX prompt NOT obtained, no auto-DM after ~6 min); genre map now covers 80 reels.
+Changelog — Dec 11, 2026 (daily discovery, learned Dec 12 on Aseem's yes): Sheet Lehar quilt-flip trend (genre 5, AI video) and Tujhe Main Pyar Karu horror→pink flip (genre 4, AI video) added to Trending now and pushed. Same batch: motion-film-skill v1.14.0 and claude-video-edit collected as tools (not patterns).
 Changelog — Dec 9, 2026 (daily discovery): remembered, on Aseem's yes — earphones-and-smile Flow trend (genre 5) and AI sweater trend (new AI-photo niche); added to Trending now, local only, not pushed.
 Changelog — Dec 8, 2026: added reels 65–68 — 65 ASCII eye (AntiGem-yes, feeds pixxer), 66 make-the-film skill (link already collected Dec 7), 67 paper-collage recipe (gated, followed + commented, auto-DM pending), 68 Baahubali/Higgsfield A/B test; genre map now covers 68 reels, Trending now rewritten.
 
