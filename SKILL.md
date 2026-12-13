@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 11, 2026 — daily discovery, learned Dec 12)
+### Trending now (Dec 12, 2026 — daily discovery, learned Dec 13)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -334,10 +334,24 @@ sent or in verified trending sources.
   reframe / punchline) with genre 5 grade flip; AI video is the
   route.
   Source: https://promptseen.com/tujhe-main-pyar-karu-viral-editing-prompt/
+- Learned Dec 12 (daily discovery, Aseem's yes): Step Into 2027 /
+  Burn 2026 — seasonal CapCut template: one photo, torch lights a
+  giant "2026", subject walks to camera, glowing "2027" reveal.
+  The burn IS the transition; old year destroyed, new year entered.
+  Template route (free/credit varies by region), no manual edit.
+  Time-boxed: dies after New Year. Trending now, not a genre.
+  Source: https://puletech.com/step-into-2027-capcut-template/
+- Learned Dec 12 (daily discovery, Aseem's yes): 2026 Moments —
+  seasonal year-recap CapCut template: counter ticks 365/365 →
+  0/365 over 34 clips, rolling movie-credits ending, 29 s, 16:9.
+  The counter is the hook; clips are interchangeable. Listicle
+  genre with a countdown spine. Time-boxed to year-end.
+  Source: https://puletech.com/2026-moments-capcut-template/
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 12, 2026 (daily discovery, learned Dec 13 on Aseem's yes): Step Into 2027/Burn 2026 and 2026 Moments seasonal templates added to Trending now. Same batch skipped: Car Aura Flex Walk (dupe of B&W→colour flip), MakeMyClip Editor (variant of existing hands). Hidden Typography in Architecture learned into pixxer §20.
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
 Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
 Changelog — Dec 9, 2026 (evening): added reel 78 — deepuuverse dancing-at-home vibe reel, caption keyword highlight (white + yellow); genre map now covers 78 reels.
