@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 12, 2026 — daily discovery, learned Dec 13)
+### Trending now (Dec 13, 2026 — daily discovery, learned Dec 13)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -347,10 +347,31 @@ sent or in verified trending sources.
   The counter is the hook; clips are interchangeable. Listicle
   genre with a countdown spine. Time-boxed to year-end.
   Source: https://puletech.com/2026-moments-capcut-template/
+- Learned Dec 13 (daily discovery, Aseem's yes): Snowfall AI trend
+  — one photo, 6–8 s: smile to camera, arms-open spin in falling
+  snow, point at camera to close. Punjabi clip carries it. The spin
+  IS the hook; point is the end prompt. Fits genre 5/8 (cinematic
+  vibe), AI video route, winter seasonal.
+  Source: https://nextreel.ai/blog/how-to-ride-the-snowfall-ai-trend-with-nextreel
+- Learned Dec 13 (daily discovery, Aseem's yes): Cinema Hall Funny
+  reaction — photo placed in a red-seat cinema hall (Gemini), then
+  8 s Flow reaction: laugh / shock / cry in sequence, caption lands
+  in the first second. Caption first, reaction second — text sets
+  the joke, face sells it. Fits genre 4 (meme reframe), AI video
+  route.
+  Source: https://presetseditor.org/viral-cinema-hall-funny-ai-video-prompt/
+- Learned Dec 13 (daily discovery, Aseem's yes): Leaving My Old
+  Self in 2026 — 15 s seasonal bridge goodbye: old self waves from
+  across a misty bridge, embers, no baked text (text added after).
+  Separation is the edit: two selves, one crossing. Fits genre 5/7
+  (cinematic / text statement), time-boxed to year-end. MakeHit
+  credits are paid ($4.99+); prompt is copyable to Flow instead.
+  Source: https://makehit.app/leaving-my-old-self-in-2026-ai-trend
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 13, 2026 (daily discovery, Aseem: "Do accordingly"): Snowfall spin-and-point, Cinema Hall Funny reaction, and Leaving My Old Self bridge added to Trending now. Same batch skipped: Paal Dabba Aeroplane (dupe of B&W→colour flip), OpenChatCut (variant of existing hands — motion-film / claude-video-edit / HyperFrames).
 Changelog — Dec 12, 2026 (daily discovery, learned Dec 13 on Aseem's yes): Step Into 2027/Burn 2026 and 2026 Moments seasonal templates added to Trending now. Same batch skipped: Car Aura Flex Walk (dupe of B&W→colour flip), MakeMyClip Editor (variant of existing hands). Hidden Typography in Architecture learned into pixxer §20.
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
 Changelog — Dec 9, 2026 (evening): added reels 71–77 — 71 3D Halloween skit (meme reframe), 72/73/75 Telugu/mythology explainers, 74 Clayface lyric-slam, 76 Telugu-dub localization, 77 pixel-art Islamic reminder (AntiGem-yes); genre map now covers 77 reels.
