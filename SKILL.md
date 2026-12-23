@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 13, 2026 — daily discovery, learned Dec 13)
+### Trending now (Dec 23, 2026 — daily discovery Dec 14–23, cleared Dec 23)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -367,10 +367,123 @@ sent or in verified trending sources.
   (cinematic / text statement), time-boxed to year-end. MakeHit
   credits are paid ($4.99+); prompt is copyable to Flow instead.
   Source: https://makehit.app/leaving-my-old-self-in-2026-ai-trend
+- Learned Dec 14: SRK dance-with-star — one photo + prompt, golden
+  Bollywood couple dance with the star, 9:16. Celebrity-dance niche;
+  the star IS the hook. Genre 5/8, AI video route.
+  Source: https://www.timesnownews.com/technology-science/shah-rukh-khan-instagram-trend-follow-this-simple-guide-to-create-viral-dancing-video-with-your-favourite-star-article-156673225
+- Learned Dec 14: Game of Thrones 2026 vs 2027 — 15 s, 16:9, teal
+  fallen warrior → red sword-draw at 8 s, centre 2026📉/2027📈 text.
+  Grade flip carries the year flip. Genre 4/5, seasonal, Flow one photo.
+  Source: https://yetechnical.com/game-of-thrones-viral-edit/
+- Learned Dec 14: Mass dialogue Alight Motion status — 16:9 photo
+  cutout, dialogue audio, bold text zoom/shake on beats, smoke/fire
+  overlays, project import. Genre 6 (localization/status), Alight route.
+  Source: https://www.uqeditz.com/2026/12/new-trending-mass-dialogue-video.html
+- Learned Dec 15: Snow Tunnel Pull-Out POV — 13 s, 9:16, camera
+  inside a snow tunnel, a hand pulls the viewer out, continuous walk.
+  POV pull-out IS the hook. Genre 5/9, Flow/Gemini one photo.
+  Source: https://meraprompt.com/viral-snow-tunnel-pull-out-ai-video-prompt-for-boys-and-girls/
+- Learned Dec 15: Airplane Text Animation status — glowing plane +
+  neon wave + smooth text animation, Alight Motion XML. Genre 7/9,
+  text-animation status niche.
+  Source: https://www.youtube.com/watch?v=CYkIffULi1c
+- Learned Dec 16: Jatayu reveal — hilltop shadow, Jatayu rises
+  behind, wings shield, feathers fall; reveal lands on the sound hit.
+  Mythology-reveal niche. Genre 5, ChatGPT keyframes + Flow clips.
+  Source: https://pr.aocode.in/prompt/jatayu-ai-video-trend-ramayanas-rises-behind-you/
+- Learned Dec 16: TV Se Bahar illusion — 10 s, person pulled out of
+  a purple-galaxy TV, hard cut at 4.0 s, silhouette-hole ending.
+  Illusion pull-out IS the edit. Genre 9, Flow 2 photos.
+  Source: https://promptscenes.in/tv-se-bahar-viral-trend-ai-video-prompt/
+- Learned Dec 16: Climb-the-2027-numbers — 8 s climb up giant 2027
+  summit digits, arms wide, pull-back. Seasonal; the digits are the
+  set. Genre 8, CapCut template route, dies after New Year.
+  Source: https://sharjeeltahir.com/blog/goodbye-2026-welcome-2027-ai-video-trend.html
+- Learned Dec 17: Invisible Riding — 10 s, 9:16, floating bike pose
+  on a village road, dark flash + laugh ending. Genre 9 one-effect
+  showcase, Flow one full-body photo, prompt free.
+  Source: https://yetechnical.com/invisible-riding-trend/
+- Learned Dec 17: Girl Dad AI story — wordless 3D story, pink
+  confetti → scrunchie/tea-party beats, 41 s original / 15 s template.
+  New wordless-3D-story niche; pattern learned, MakeViral tool is
+  paid (228 credits). Genre 5, AI video route.
+  Source: https://www.makeviral.ai/templates/pixar-baby-dad-ai-story
+- Learned Dec 17: Village Love letter — 15 s, 5 shots, misty lane →
+  letter on ledge → read, Hindi-Urdu song. Genre 5/6 cinematic
+  localization; pattern learned, MakeViral tool is paid.
+  Source: https://www.makeviral.ai/templates/village-love-ai-trend
+- Learned Dec 18: Winter Fan — 10 s one-shot foggy rooftop whip to a
+  green charpai, pink fans + hose water. Genre 4 seasonal meme;
+  AI only, never shoot water+fan live. Flow reference+photo.
+  Source: https://yetechnical.com/winter-fan-trend/
+- Learned Dec 18: Christmas Ice Queen triple portrait — 17 s, same
+  person at 3 scales (sky face / fur-coat snowflake / tiny village
+  walker), slow zoom out. Triple-scale poster composition. Genre 5/8.
+  Source: https://promptbeel.com/viral-christmas-ice-queen-ai-video-prompt/
+- Learned Dec 18: Doomsday meme — one person plays both voices
+  ("You like that?" / "Not really"), plain centre text. Genre 4;
+  delivery IS the edit, zero grade.
+  Source: https://www.hookstudio.ai/guides/how-to-make-the-doomsday-meme
+- Learned Dec 19: Double Exposure AI portrait — small colour laughing
+  self + giant B&W profile in one frame. Poster composition, fits
+  pixxer too. Genre 8, AI-photo route.
+  Source: https://trendingnowlive.com/posts/double-exposure-ai-photo-prompts-copy-paste
+- Learned Dec 20: Inshallah One Day / 2027 Kaaba Door — 10 s, 2026
+  door → 2027 door → Kaaba courtyard night walk, nasheed. Seasonal
+  Islamic niche; the door IS the transition. Genre 5/7, template route.
+  Source: https://puletech.com/inshallah-one-day/
+- Learned Dec 20: Human Printer — 14 s one-take, person slides under
+  a roller, life-size paper print pulled out. Illusion niche, genre 9;
+  prompt route copyable, PoseLoop tool paid.
+  Source: https://poseloop.app/blog/how-to-make-human-printer-ai-video
+- Learned Dec 20: AI action photos, 8mm fisheye — worm's-eye
+  step-over camera, sneaker sole foreground, hand to lens, architecture
+  curves. Photo composition, genre 8, ChatGPT/Gemini prompt route.
+  Source: https://timesofindia.indiatimes.com/technology/tech-news/after-the-1980s-ai-photo-trend-action-photos-are-taking-over-instagram-how-to-create-ultra-realistic-action-photography-for-stories/articleshow/136894203.cms
+- Learned Dec 21: Stereo Hearts red-text — ~30 s, huge red lyrics
+  behind the subject + music-player song list at left. Genre 1
+  lyric-slam; text behind subject IS the depth. Template route.
+  Source: https://promptpin.in/templates/stereo-hearts-capcut-template-link-viral-reel-edit/
+- Learned Dec 21: Jingle Bell Brazil dance — 3 s freeze → beat-drop
+  arm-cross/chest-tap/hand-to-mouth, blue room. Seasonal genre 4/8,
+  dies after Christmas; freeze-then-drop hook is reusable.
+  Source: https://dhanuksoftwares.com/blog/jingle-bell-brazil-dance-capcut-template/
+- Learned Dec 22: Veeron Ke Veer Aa — burnt-orange saree, pallu forms
+  a giant loop in the sky, 9 hard-cut shots/10 s, final stare.
+  Mythology look, no text, fabric IS the effect. Genre 5, Flow route.
+  Source: https://yetechnical.com/veeron-ke-veer-aa-trend/
+- Learned Dec 22: Aae Ho Kaa Ho beach walk — black shutter opens →
+  crash zoom → slow walk, white flashes on beat, teal grade. Genre
+  5/9; shutter-open hook reusable anywhere. Flow one full-body photo.
+  Source: https://yetechnical.com/aae-ho-kaa-ho-trend/
+- Learned Dec 22: We Don't Dance — UK drill lead-swap: you rap
+  centre, crew lines up, blue cartoon smoke wipes to white, solo
+  ending. New niche; pattern learned, MakeViral tool paid, prompt
+  copyable to Flow.
+  Source: https://www.makeviral.ai/templates/we-dont-dance-ai-trend
+- Learned Dec 22: Jau Tujhse Dur Dur typography-mask — first 5 s you
+  show only inside cut-out words, star opens at 5 s to warm full
+  video, side lyrics. Genre 1/9, text-as-window; rebuild in
+  Alight/AntiGem (CapCut blocked in India).
+  Source: https://gptseen.com/jau-tujhse-dur-dur-hangover-reel-template/
+- Learned Dec 23: Shiva Milk Abhishek helicopter — 10 s one-take,
+  smile → milk onto colossal Shiva forehead → tilt to crowd → milk
+  face hold. Devotional niche, genre 5/9, Flow one photo.
+  Source: https://vieditor.in/shiva-milk-abhishek-ai-video-prompt-viral-helicopter-trend/
+- Learned Dec 23: Christmas Profile Decoration — tiny you climbs out
+  of your DP, decorates your profile by hand, steps back smiling.
+  Profile-UI niche, genre 9, Flow/Gemini screenshot + face photo.
+  Source: https://preseteditor.net/christmas-instagram-profile-decoration-ai-video-prompt/
+- Learned Dec 23: Villain Aura attitude — 15 s 16:9, 9 beats: legs →
+  watch adjust → head-turn → sunglasses hero hold; text flips
+  white/red. Genre 5/7, attitude niche.
+  Source: https://www.surajspace.in/prompt.php?id=22
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 20–23, 2026 (daily discovery, cleared Dec 23 on Aseem's "nee ishtam" — Doom verdicts from now on): 12 patterns added to Trending now — Inshallah One Day, Human Printer, AI action photos, Stereo Hearts red-text, Jingle Bell Brazil, Veeron Ke Veer Aa, Aae Ho Kaa Ho, We Don't Dance, Jau Tujhse Dur Dur, Shiva Milk Abhishek, Christmas Profile Decoration, Villain Aura. Skipped: Don Moretti + motion-kit (Dec 20), 365/365 poster + Aeroplane Love Story + explainer-video dupe (Dec 21), NeoTechify video-editing-skill (Dec 22), Christmas Bathtub Santa + codingmoney/claude-video-editor (Dec 23) — dupes/variants.
+Changelog — Dec 14–19, 2026 (daily discovery, local edit Dec 19, kept and pushed Dec 23 on Aseem's yes): 15 patterns added to Trending now — SRK dance-with-star, Game of Thrones 2026 vs 2027, Mass dialogue status, Snow Tunnel Pull-Out, Airplane Text Animation, Jatayu reveal, TV Se Bahar, Climb-the-2027-numbers, Invisible Riding, Girl Dad, Village Love letter, Winter Fan, Christmas Ice Queen, Doomsday meme, Double Exposure portrait. Tools collected: unparalleled-motion-design, code-video, mografy. Skipped: split-self handshake + ytb-edit-kit (Dec 14), Lamborghini flex + malenaaza/video-editor-skill (Dec 15), Mercedes Aura Flex + Orkas-VideoStudio (Dec 16), Rainbow Breath + vedit (Dec 17), Stop Asking Santa (Dec 18), Kangna Tera Ni + claude-video-editing-god-mode + motion-graphics-master-skill (Dec 19) — dupes/variants of existing patterns and hands.
 Changelog — Dec 13, 2026 (daily discovery, Aseem: "Do accordingly"): Snowfall spin-and-point, Cinema Hall Funny reaction, and Leaving My Old Self bridge added to Trending now. Same batch skipped: Paal Dabba Aeroplane (dupe of B&W→colour flip), OpenChatCut (variant of existing hands — motion-film / claude-video-edit / HyperFrames).
 Changelog — Dec 12, 2026 (daily discovery, learned Dec 13 on Aseem's yes): Step Into 2027/Burn 2026 and 2026 Moments seasonal templates added to Trending now. Same batch skipped: Car Aura Flex Walk (dupe of B&W→colour flip), MakeMyClip Editor (variant of existing hands). Hidden Typography in Architecture learned into pixxer §20.
 Changelog — Dec 9, 2026: added reels 69–70 — 69 Higgsfield workshop announcement (no verdict), 70 gangadhar.online "12 looks" listicle (AI images first, then AntiGem assembles; prompts gated behind "comment EFFECTS", collection run Dec 9); genre map now covers 70 reels.
