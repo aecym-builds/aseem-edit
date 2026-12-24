@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 23, 2026 — daily discovery Dec 14–23, cleared Dec 23)
+### Trending now (Dec 24, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -478,10 +478,42 @@ sent or in verified trending sources.
   watch adjust → head-turn → sunglasses hero hold; text flips
   white/red. Genre 5/7, attitude niche.
   Source: https://www.surajspace.in/prompt.php?id=22
+- Learned Dec 24: 24/25/26 calendar flip — 6–8 s, locked camera,
+  paper calendar flips 24 → 25 → 26, lights/gifts/glow build per
+  flip, final frame held 1 s. Numbers ARE the text; number-lock
+  prompt (ban all other digits/month text) or digits melt. Genre
+  7/9, Flow/Veo route, dies after Dec 26. Caption honestly:
+  "once in 100 years" (1926/2026/2126), never "first time".
+  Source: https://www.oneattempttest.in/2026/12/24-25-26-christmas-ai-video-prompt.html
+- Learned Dec 24: La Bamba subway two-seat — 15 s, photo 1 sings
+  loud (fists on beat, arm up), photo 2 beside them half-embarrassed
+  laughing; first ~6 s quiet so the singing ambushes. Singer/
+  sufferer contrast IS the joke; photo order = seat order. Genre 4,
+  AI reference-video route; RapVideo tool paid ($1.74+ at 480p),
+  pattern only, CapCut template versions exist (free claim
+  unverified, CapCut blocked in India).
+  Source: https://rapvideo.ai/blog/how-to-do-the-la-bamba-subway-ai-trend
+- Learned Dec 24: Isekai AI anime-lead swap — photo redrawn as an
+  anime character sheet first (front / full outfit / profile, in
+  the clip's line work), then the anime edit remade shot-for-shot
+  with that character as lead, original audio back on. Heart-hands
+  band edit led (154k remakes Dec 23), then B&W manga squad,
+  anime opening. Genre 1/5 anime niche; character-sheet-first is
+  the reusable method. Tools paid (10 credits, $9.99 pack, no free
+  trial on the checked site) — pattern learned, not a get.
+  Source: https://aitrendvideo.io/blog/what-is-isekai-ai
+- Learned Dec 24: Santa Caught on Camera / Santa Cam — one photo
+  of your EMPTY room/door/yard, night-vision CCTV grade, REC +
+  timestamp corner, Santa places gifts / eats cookie / "shh" to
+  camera, 5–10 s, no speech. Your own home IS the hook; locked
+  room, only the visitor moves. Genre 9/4, AI video route,
+  Christmas-Eve seasonal; label AI, never pass as real footage.
+  Source: https://fuzana.com/en/blog/trend-of-the-day/santa-caught-on-camera-ai-trend
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 24, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — 24/25/26 calendar flip, La Bamba subway two-seat, Isekai AI anime-lead swap, Santa Caught on Camera. Skipped: Not The End of The Year CapCut template — variant of 2026 Moments / Leaving My Old Self year-flip.
 Changelog — Dec 20–23, 2026 (daily discovery, cleared Dec 23 on Aseem's "nee ishtam" — Doom verdicts from now on): 12 patterns added to Trending now — Inshallah One Day, Human Printer, AI action photos, Stereo Hearts red-text, Jingle Bell Brazil, Veeron Ke Veer Aa, Aae Ho Kaa Ho, We Don't Dance, Jau Tujhse Dur Dur, Shiva Milk Abhishek, Christmas Profile Decoration, Villain Aura. Skipped: Don Moretti + motion-kit (Dec 20), 365/365 poster + Aeroplane Love Story + explainer-video dupe (Dec 21), NeoTechify video-editing-skill (Dec 22), Christmas Bathtub Santa + codingmoney/claude-video-editor (Dec 23) — dupes/variants.
 Changelog — Dec 14–19, 2026 (daily discovery, local edit Dec 19, kept and pushed Dec 23 on Aseem's yes): 15 patterns added to Trending now — SRK dance-with-star, Game of Thrones 2026 vs 2027, Mass dialogue status, Snow Tunnel Pull-Out, Airplane Text Animation, Jatayu reveal, TV Se Bahar, Climb-the-2027-numbers, Invisible Riding, Girl Dad, Village Love letter, Winter Fan, Christmas Ice Queen, Doomsday meme, Double Exposure portrait. Tools collected: unparalleled-motion-design, code-video, mografy. Skipped: split-self handshake + ytb-edit-kit (Dec 14), Lamborghini flex + malenaaza/video-editor-skill (Dec 15), Mercedes Aura Flex + Orkas-VideoStudio (Dec 16), Rainbow Breath + vedit (Dec 17), Stop Asking Santa (Dec 18), Kangna Tera Ni + claude-video-editing-god-mode + motion-graphics-master-skill (Dec 19) — dupes/variants of existing patterns and hands.
 Changelog — Dec 13, 2026 (daily discovery, Aseem: "Do accordingly"): Snowfall spin-and-point, Cinema Hall Funny reaction, and Leaving My Old Self bridge added to Trending now. Same batch skipped: Paal Dabba Aeroplane (dupe of B&W→colour flip), OpenChatCut (variant of existing hands — motion-film / claude-video-edit / HyperFrames).
