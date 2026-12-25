@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 24, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
+### Trending now (Dec 25, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -509,10 +509,37 @@ sent or in verified trending sources.
   room, only the visitor moves. Genre 9/4, AI video route,
   Christmas-Eve seasonal; label AI, never pass as real footage.
   Source: https://fuzana.com/en/blog/trend-of-the-day/santa-caught-on-camera-ai-trend
+- Learned Dec 25: Multiple Clone Effect — three identical copies
+  of you in one scene, different poses/moves, same face/outfit.
+  Distinct from reel 17 clone trail (echo repeats): here clones
+  co-exist and interact. Genre 9, Flow reference video + one photo,
+  identity-lock prompt.
+  Source: https://promptseen.com/viral-multiple-clone-effect-ai-video-editing/
+- Learned Dec 25: Jingle Bell HOOSTRAP transition — 12 s, 16
+  slots / 6 looks repeated, black-flash hook (photo→black→photo,
+  sound stops), red-outline cut-out grows at 2.7 s, B&W + red HA
+  words + furry hat at 6.1 s, white-ray close. ~75,000 uses Dec 25.
+  Black-flash + red-outline cut-out are reusable; bells die after
+  Christmas. Genre 8/9, CapCut template (blocked in India — rebuild
+  in VN/Alight/AntiGem).
+  Source: https://promptseen.com/jingle-bell-jingle-bell-capcut-template/
+- Learned Dec 25: K-On / kawaii filler edit — toughest/deadpan
+  face cast into the sugary K-On! ending (hearts, cake walls, star
+  over eye), 12 s 1:1, band stays, only centre star swaps.
+  Contrast casting IS the joke; grumpiest photo wins. Genre 4
+  anime niche. Tool paid (6–20 credits, $9.99 pack) — pattern only.
+  Source: https://videoeffect.org/kawaii-filler-edit-ai-trend
+- Learned Dec 25: AI manga-to-anime split — colour anime fight on
+  top, B&W manga storyboard strip (3 slanted panels, screentone)
+  underneath, strip swaps synced to cuts, ~30 s. Showing the
+  storyboard IS the proof. Genre 5/10. Chain paid (~$9/clip Dec 18)
+  — pattern only; AntiGem can stack strips under any clip.
+  Source: https://www.atlascloud.ai/blog/tips/ai-manga-to-anime
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 25, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Multiple Clone Effect, Jingle Bell HOOSTRAP transition, K-On/kawaii filler edit, AI manga-to-anime split. Skipped: awa-video-reel — variant of existing hands, needs paid Claude plan.
 Changelog — Dec 24, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — 24/25/26 calendar flip, La Bamba subway two-seat, Isekai AI anime-lead swap, Santa Caught on Camera. Skipped: Not The End of The Year CapCut template — variant of 2026 Moments / Leaving My Old Self year-flip.
 Changelog — Dec 20–23, 2026 (daily discovery, cleared Dec 23 on Aseem's "nee ishtam" — Doom verdicts from now on): 12 patterns added to Trending now — Inshallah One Day, Human Printer, AI action photos, Stereo Hearts red-text, Jingle Bell Brazil, Veeron Ke Veer Aa, Aae Ho Kaa Ho, We Don't Dance, Jau Tujhse Dur Dur, Shiva Milk Abhishek, Christmas Profile Decoration, Villain Aura. Skipped: Don Moretti + motion-kit (Dec 20), 365/365 poster + Aeroplane Love Story + explainer-video dupe (Dec 21), NeoTechify video-editing-skill (Dec 22), Christmas Bathtub Santa + codingmoney/claude-video-editor (Dec 23) — dupes/variants.
 Changelog — Dec 14–19, 2026 (daily discovery, local edit Dec 19, kept and pushed Dec 23 on Aseem's yes): 15 patterns added to Trending now — SRK dance-with-star, Game of Thrones 2026 vs 2027, Mass dialogue status, Snow Tunnel Pull-Out, Airplane Text Animation, Jatayu reveal, TV Se Bahar, Climb-the-2027-numbers, Invisible Riding, Girl Dad, Village Love letter, Winter Fan, Christmas Ice Queen, Doomsday meme, Double Exposure portrait. Tools collected: unparalleled-motion-design, code-video, mografy. Skipped: split-self handshake + ytb-edit-kit (Dec 14), Lamborghini flex + malenaaza/video-editor-skill (Dec 15), Mercedes Aura Flex + Orkas-VideoStudio (Dec 16), Rainbow Breath + vedit (Dec 17), Stop Asking Santa (Dec 18), Kangna Tera Ni + claude-video-editing-god-mode + motion-graphics-master-skill (Dec 19) — dupes/variants of existing patterns and hands.
