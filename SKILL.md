@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 25, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
+### Trending now (Dec 26, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -535,10 +535,35 @@ sent or in verified trending sources.
   storyboard IS the proof. Genre 5/10. Chain paid (~$9/clip Dec 18)
   — pattern only; AntiGem can stack strips under any clip.
   Source: https://www.atlascloud.ai/blog/tips/ai-manga-to-anime
+- Learned Dec 26: Plush 6 & 7 crossing — 12 s, snowy night, teary
+  plush 6 shakes hand / head pat, step over glowing red line, sky
+  flips 2026→2027, smiling plush 7 in Santa hat walks on with you.
+  Year as characters you say goodbye to; digits-lock + face-lock
+  first. Genre 5/7, seasonal, Flow/Veo one photo, prompt free.
+  Source: https://www.oneattempttest.in/2026/12/goodbye-2026-ai-video-prompt.html
+- Learned Dec 26: Goku Saves — SSJ4 Goku flies into another anime's
+  saddest death scene at the last second and stops it; title
+  "SSJ4 Goku saves…", compilations + "which scene next?" poll.
+  Fix-the-ending IS the hook. Genre 4/5 anime niche, AI video
+  (Kling/Higgsfield named, paid) — pattern only, label AI.
+  Source: https://www.trendrundown.com/x/what-is-the-goku-saves-ai-trend
+- Learned Dec 26: 2027 Is Coming Buddy — 14 s deadpan walk-and-talk
+  "stay single and get rich, loyalty doesn't work" → bass-drop
+  smirk/nod at 10 s, golden-hour coat. Anti-sentimental New Year
+  camp; speech-then-drop pacing reusable. Genre 7/4. Tool paid
+  $9.99 — pattern only, rebuild with viral sound + own text.
+  Source: https://trendtemplate.com/2027-is-coming-buddy-ai
+- Learned Dec 26: Kangaroo Pouch — giant kangaroo opens pouch in
+  supermarket, scoops you in (shrink to fit), head pops over rim,
+  three hops down aisle, one continuous shot, no text. Absurd
+  pickup IS the joke. Genre 9/4. Tool paid $4.99/$9.99 — pattern
+  only, prompt copyable to Flow.
+  Source: https://remakethetrend.com/trends/kangaroo-pouch-ai-trend/
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 26, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Plush 6 & 7 crossing, Goku Saves, 2027 Is Coming Buddy, Kangaroo Pouch. Skipped: BMW firework car reveal — variant of Mercedes/Lamborghini car-reveal aura flex.
 Changelog — Dec 25, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Multiple Clone Effect, Jingle Bell HOOSTRAP transition, K-On/kawaii filler edit, AI manga-to-anime split. Skipped: awa-video-reel — variant of existing hands, needs paid Claude plan.
 Changelog — Dec 24, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — 24/25/26 calendar flip, La Bamba subway two-seat, Isekai AI anime-lead swap, Santa Caught on Camera. Skipped: Not The End of The Year CapCut template — variant of 2026 Moments / Leaving My Old Self year-flip.
 Changelog — Dec 20–23, 2026 (daily discovery, cleared Dec 23 on Aseem's "nee ishtam" — Doom verdicts from now on): 12 patterns added to Trending now — Inshallah One Day, Human Printer, AI action photos, Stereo Hearts red-text, Jingle Bell Brazil, Veeron Ke Veer Aa, Aae Ho Kaa Ho, We Don't Dance, Jau Tujhse Dur Dur, Shiva Milk Abhishek, Christmas Profile Decoration, Villain Aura. Skipped: Don Moretti + motion-kit (Dec 20), 365/365 poster + Aeroplane Love Story + explainer-video dupe (Dec 21), NeoTechify video-editing-skill (Dec 22), Christmas Bathtub Santa + codingmoney/claude-video-editor (Dec 23) — dupes/variants.
