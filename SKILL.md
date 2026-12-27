@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 26, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
+### Trending now (Dec 27, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -559,10 +559,30 @@ sent or in verified trending sources.
   pickup IS the joke. Genre 9/4. Tool paid $4.99/$9.99 — pattern
   only, prompt copyable to Flow.
   Source: https://remakethetrend.com/trends/kangaroo-pouch-ai-trend/
+- Learned Dec 27: What's Your Wish for 2027 / ATM — 8–12 s, calm
+  wish selfie + question text, hard beat-drop cut to B&W CCTV ATM
+  cash fountain, grin up at camera. Sincere setup / rude answer IS
+  the joke; CCTV ugliness is the costume. Genre 4/7, Flow one photo,
+  prompt free, generic unreadable notes only.
+  Source: https://www.oneattempttest.in/2026/12/wish-for-2027-ai-video-prompt-guide.html
+- Learned Dec 27: Fashion Show Front Row / mamacita — ~10 s, gown
+  sweeps past lens, camera finds you seated front row, slow creep-in,
+  smile/wink on "Ooh, mamacita!" No-performance template: photo IS
+  the performance. Genre 8/4, CapCut template/AI photo-to-video,
+  some templates paid — check before render.
+  Source: https://stupiddope.com/2026/12/fashion-show-front-row-trend-explained/
+- Learned Dec 27: Baki Prisoners crew lineup — 5 photos, low-angle
+  group shot then 5 cold close-ups, slowed Megalomaniac; anime
+  blue-gray 4:3 or photoreal black-studio 16:9 (Dec 23 wave).
+  Crew-as-bosses IS the hook; slot order = close-up order. Genre
+  5/4 anime niche. FavsLab paid $6.99 — pattern only, rebuild
+  ChatGPT images + CapCut/Alight layers.
+  Source: https://favslab.com/templates/baki-prisoners-meme-ai-trend
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 27, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 3 patterns added to Trending now — What's Your Wish ATM, Fashion Show Front Row, Baki Prisoners. Skipped: 2026 Lake Jump — variant of climb/plush year-digits; nagara214/video-editing-as-coding — Blender 4.5+ desktop + paid video-renderer keys, licence NOASSERTION.
 Changelog — Dec 26, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Plush 6 & 7 crossing, Goku Saves, 2027 Is Coming Buddy, Kangaroo Pouch. Skipped: BMW firework car reveal — variant of Mercedes/Lamborghini car-reveal aura flex.
 Changelog — Dec 25, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Multiple Clone Effect, Jingle Bell HOOSTRAP transition, K-On/kawaii filler edit, AI manga-to-anime split. Skipped: awa-video-reel — variant of existing hands, needs paid Claude plan.
 Changelog — Dec 24, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — 24/25/26 calendar flip, La Bamba subway two-seat, Isekai AI anime-lead swap, Santa Caught on Camera. Skipped: Not The End of The Year CapCut template — variant of 2026 Moments / Leaving My Old Self year-flip.
