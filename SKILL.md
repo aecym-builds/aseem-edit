@@ -293,7 +293,7 @@ sent or in verified trending sources.
 4. **Changelog.** Every update gets one dated line at the end of this
    section: what was added and from which reels.
 
-### Trending now (Dec 27, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
+### Trending now (Dec 28, 2026 — daily discovery, cleared same day on Aseem's Dec 23 delegation)
 
 - New pattern: selective color highlight in captions — white body
   text, yellow on the punchline words ("single era"), over a
@@ -578,10 +578,35 @@ sent or in verified trending sources.
   5/4 anime niche. FavsLab paid $6.99 — pattern only, rebuild
   ChatGPT images + CapCut/Alight layers.
   Source: https://favslab.com/templates/baki-prisoners-meme-ai-trend
+- Learned Dec 28: Lalala Pipipi green-lawn mood swing — 10 s,
+  locked overhead, face huge on bright lawn: grumpy arms-crossed
+  (0–2 s) → furious singing eyes shut (2–5 s) → fist shake (5–7 s)
+  → innocent grin held (7–10 s). Camera lock + face lock; grin on
+  last note IS the payoff. Genre 4/8, Flow one photo, prompt free.
+  Source: https://www.oneattempttest.in/2026/12/lalala-pipipi-ai-video-prompt.html
+- Learned Dec 28: Travel timeline map — 8 s flat pastel map from
+  above, face in round marker rides a self-drawing blue line
+  pin to pin (place-name tags only text), camera rises to whole
+  route + marker bounce. Genre 3/10 travel niche; AntiGem can
+  draw this flat version in code, no AI video needed.
+  Source: https://greetprompts.com/articles/trending-ai-video-editing-prompts
+- Learned Dec 28: Lil Tony Boogers Money white-room duo — 14 s
+  one take, white cyclorama, high wide lens, lead + hype friend
+  point/fan cash/toss bills on beat, palm-reach finale. White
+  room makes green cash pop; duo slots = casting joke. Genre
+  8/4 hip-hop flex. Tool paid $9.99 — pattern only, prompt to Flow.
+  Source: https://trendtemplate.com/lil-tony-boogers-money-ai
+- Learned Dec 28: Space jellyfish over your own sky — one photo
+  of your street/rooftop, sky turns dusk, rocket point rises,
+  glowing dome + streamers bloom over the known place. Known
+  place + impossible sky IS the hook. Genre 8/9 space niche,
+  AI video route; label AI, never pass as real sighting.
+  Source: https://fuzana.com/en/blog/trend-of-the-day/space-jellyfish-ai-trend
 - The deciding rule still holds: real footage → CapCut, drawn/text →
   AntiGem, generated footage → AI video. AntiGem fully does 29 of 80,
   partly 47.
 
+Changelog — Dec 28, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Lalala Pipipi mood swing, Travel timeline map, Lil Tony white-room duo, Space jellyfish. Tool got: awesome-video-skills (MIT, created Dec 26, code-rendered film + check.mjs quality checker, Node/Chromium/ffmpeg local) cloned to skills-for-aseem/. Skipped: New Year Same Me sofa crawl — variant of plush/2027-buddy year-crossing.
 Changelog — Dec 27, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 3 patterns added to Trending now — What's Your Wish ATM, Fashion Show Front Row, Baki Prisoners. Skipped: 2026 Lake Jump — variant of climb/plush year-digits; nagara214/video-editing-as-coding — Blender 4.5+ desktop + paid video-renderer keys, licence NOASSERTION.
 Changelog — Dec 26, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Plush 6 & 7 crossing, Goku Saves, 2027 Is Coming Buddy, Kangaroo Pouch. Skipped: BMW firework car reveal — variant of Mercedes/Lamborghini car-reveal aura flex.
 Changelog — Dec 25, 2026 (daily discovery, cleared same day on Aseem's Dec 23 "nee ishtam" delegation): 4 patterns added to Trending now — Multiple Clone Effect, Jingle Bell HOOSTRAP transition, K-On/kawaii filler edit, AI manga-to-anime split. Skipped: awa-video-reel — variant of existing hands, needs paid Claude plan.
